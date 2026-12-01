@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "siteTitle": "Yaswanth Vardhan Killampalli | Software Engineer & AI Enthusiast",
+    "siteDescription": "Portfolio of Yaswanth Vardhan Killampalli, a full stack developer working with the MERN stack and AI/ML integrations.",
+    "siteUrl": "https://www.yashcodes.tech",
+    "language": "en",
+    "themeColor": "#0b0b14"
+  },
+
+  "profile": {
+    "name": "Yaswanth Vardhan Killampalli",
+    "shortName": "yash",
+    "role": "Software Engineer & AI Enthusiast",
+    "pronouns": "He/Him",
+    "avatar": "/images/pfp.webp",
+    "availability": {
+      "isAvailable": true,
+      "label": "Available for work"
+    },
+    "location": {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "country": "India",
+      "display": "Vijayawada, Andhra Pradesh, India"
+    }
+  },
+
+  "contactInfo": {
+    "email": "yaswanthkillampalli@gmail.com",
+    "phone": "+91 72071 00712"
+  },
+
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "sublabel": "Source code",
+      "icon": "github",
+      "url": "https://github.com/yaswanthkillampalli"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "sublabel": "Professional",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/yaswanthkillampalli"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "sublabel": "Say hello",
+      "icon": "mail",
+      "url": "mailto:yaswanthkillampalli@gmail.com"
+    },
+    {
+      "id": "portfolio",
+      "label": "Website",
+      "sublabel": "yashcodes.tech",
+      "icon": "globe",
+      "url": "https://www.yashcodes.tech"
+    }
+  ],
+
+  "sections": [
+    { "id": "hero", "label": "Home", "order": 1, "showInNav": true },
+    { "id": "about", "label": "About", "order": 2, "showInNav": true },
+    { "id": "skills", "label": "Skills", "order": 3, "showInNav": true },
+    { "id": "projects", "label": "Projects", "order": 4, "showInNav": true },
+    { "id": "experience", "label": "Experience", "order": 5, "showInNav": true },
+    { "id": "education", "label": "Education", "order": 6, "showInNav": true },
+    { "id": "certifications", "label": "Certifications", "order": 7, "showInNav": true },
+    { "id": "contact", "label": "Contact", "order": 8, "showInNav": true }
+  ],
+
+  "typing": {
+    "speedMsPerChar": 28,
+    "startDelayMs": 250,
+    "pauseBetweenLinesMs": 350,
+    "showCursor": true,
+    "cursorChar": "▍",
+    "allowSkip": true,
+    "triggerThreshold": 0.35
+  },
+
+  "hero": {
+    "eyebrow": "Software Engineer & AI Enthusiast",
+    "typedLines": [
+      "Crafting digital experiences",
+      "with precision."
+    ],
+    "tagline": "Third-year Computer Science student and Full Stack Web Developer with hands-on experience in the MERN stack and AI/ML integrations.",
+    "ctas": [
+      { "id": "works", "label": "View Works", "target": "#projects", "variant": "primary", "icon": "arrow-right" },
+      { "id": "contact", "label": "Get in Touch", "target": "#contact", "variant": "ghost", "icon": "mail" }
+    ]
+  },
+
+  "about": {
+    "title": "About Me",
+    "prompt": "$ whoami",
+    "paragraphs": [
+      "Third-year Computer Science student and Full Stack Web Developer with hands-on experience in the MERN stack and AI/ML integrations.",
+      "Passionate about building scalable web applications and automating workflows to reduce human error.",
+      "Proven ability to deliver end-to-end projects, from cloud-hosted collegiate platforms to AI-powered threat prediction models, with a strong focus on clean code and reliable system performance."
+    ],
+    "quickFacts": [
+      { "label": "Based in", "value": "Vijayawada, India" },
+      { "label": "Studying", "value": "B.Tech, Computer Science Engineering" },
+      { "label": "CGPA", "value": "8.7" },
+      { "label": "Focus", "value": "Full Stack & AI/ML" }
+    ]
+  },
+
+  "skills": {
+    "title": "Technical Skills",
+    "prompt": "$ ls ./skills",
+    "categories": [
+      {
+        "id": "languages",
+        "label": "Programming Languages",
+        "items": [
+          { "name": "C++", "icon": "cplusplus" },
+          { "name": "Python", "icon": "python" },
+          { "name": "Java", "icon": "java" },
+          { "name": "JavaScript", "icon": "javascript" }
+        ]
+      },
+      {
+        "id": "frontend",
+        "label": "Frontend Development",
+        "items": [
+          { "name": "HTML", "icon": "html5" },
+          { "name": "CSS", "icon": "css3" },
+          { "name": "React.js", "icon": "react" },
+          { "name": "Next.js", "icon": "nextjs" }
+        ]
+      },
+      {
+        "id": "backend",
+        "label": "Backend Development",
+        "items": [
+          { "name": "Node.js", "icon": "nodejs" },
+          { "name": "Express.js", "icon": "express" }
+        ]
+      },
+      {
+        "id": "databases",
+        "label": "Databases",
+        "items": [
+          { "name": "MongoDB", "icon": "mongodb" },
+          { "name": "PostgreSQL", "icon": "postgresql" },
+          { "name": "Supabase", "icon": "supabase" }
+        ]
+      },
+      {
+        "id": "ai-ml",
+        "label": "AI / Machine Learning",
+        "items": [
+          { "name": "AI Integration", "icon": "sparkles" }
+        ]
+      },
+      {
+        "id": "cloud-devops",
+        "label": "Cloud & DevOps",
+        "items": [
+          { "name": "Microsoft Azure", "icon": "azure" },
+          { "name": "Cloudflare Tunnels", "icon": "cloudflare" }
+        ]
+      },
+      {
+        "id": "tools",
+        "label": "Tools & Technologies",
+        "items": [
+          { "name": "Git", "icon": "git" },
+          { "name": "n8n", "icon": "n8n" }
+        ]
+      }
+    ]
+  },
+
+  "projects": {
+    "title": "Selected Works",
+    "prompt": "$ git log --projects",
+    "items": [
+      {
+        "id": "code-sprint",
+        "title": "Code Sprint Platform",
+        "subtitle": "Online competitive programming platform",
+        "duration": { "start": "Feb 2026", "end": "Mar 2026", "display": "Feb 2026 – Mar 2026" },
+        "featured": true,
+        "summary": "An online competitive programming platform with a sandboxed automated code judge that securely runs code across multiple language runtimes.",
+        "highlights": [
+          "Established an online competitive programming platform featuring a sandboxed automated code judge to securely execute code across multiple language runtimes.",
+          "Self-hosted and configured the Judge0 execution engine within a localized WSL environment, utilizing Cloudflare Tunnels to securely expose endpoints without open ports.",
+          "Formulated a real-time, socket-driven leaderboard tracking metrics for 100+ concurrent users, processing simultaneous submissions with evaluation latency under 200 ms.",
+          "Deployed a centralized contest coordinator dashboard enabling early finisher detection to dynamically designate event winners based on completion speed."
+        ],
+        "metrics": [
+          { "value": "100+", "label": "Concurrent users" },
+          { "value": "<200 ms", "label": "Evaluation latency" }
+        ],
+        "techStack": ["Next.js", "MongoDB", "Judge0", "WSL", "Cloudflare Tunnels"],
+        "links": [
+          { "type": "live", "label": "Live Demo", "url": "https://codesprint.yashcodes.tech", "icon": "globe" },
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/code-sprint", "icon": "github" }
+        ]
+      },
+      {
+        "id": "mailops",
+        "title": "MailOps",
+        "subtitle": "AI-Powered Email Operations Dashboard",
+        "duration": { "start": "Oct 2025", "end": "Nov 2025", "display": "Oct 2025 – Nov 2025" },
+        "featured": true,
+        "summary": "An email triaging dashboard that classifies incoming messages through concurrent LLM orchestration and tracks tickets on a Kanban board.",
+        "highlights": [
+          "Constructed an active email triaging engine parsing incoming messages via webhooks, processing classification tasks in under 500 ms via concurrent LLM orchestration.",
+          "Styled a clean 10|30|60 interface to isolate core workspace layout modules, containing dynamic context elements that handle up to 1,200 emails daily without data drag.",
+          "Executed a fast Kanban module backed by asynchronous database polling on Supabase PostgreSQL, preventing data drift across multi-user ticket status changes."
+        ],
+        "metrics": [
+          { "value": "<500 ms", "label": "Classification time" },
+          { "value": "1,200", "label": "Emails per day" }
+        ],
+        "techStack": ["Next.js", "TypeScript", "Groq", "Cerebras", "Resend", "Supabase", "Vercel"],
+        "links": [
+          { "type": "live", "label": "Live Demo", "url": "https://mailops.yashcodes.tech", "icon": "globe" },
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/mailops", "icon": "github" }
+        ]
+      }
+    ],
+    "archive": {
+      "label": "View all on GitHub",
+      "url": "https://github.com/yaswanthkillampalli?tab=repositories"
+    }
+  },
+
+  "experience": {
+    "title": "Experience",
+    "prompt": "$ cat ./experience.log",
+    "items": [
+      {
+        "id": "infosys-ml-intern",
+        "company": "Infosys",
+        "companyUrl": null,
+        "role": "Machine Learning Engineering Intern",
+        "type": "Internship",
+        "location": "Vijayawada, AP",
+        "duration": { "start": "Aug 2025", "end": "Oct 2025", "display": "Aug 2025 – Oct 2025" },
+        "highlights": [
+          "Built an AI-based cyber threat prediction system using Python and FastAPI to detect and block server vulnerabilities in real-time, reducing response times by 30%.",
+          "Trained a reinforcement learning model with over 98% accuracy, designed to continuously learn and adapt to new attack patterns.",
+          "Developed a responsive frontend dashboard with interactive charts for monitoring network health and server status.",
+          "Connected multiple servers and optimized data processing pipelines to significantly reduce system latency."
+        ],
+        "metrics": [
+          { "value": "30%", "label": "Faster response times" },
+          { "value": "98%+", "label": "Model accuracy" }
+        ],
+        "techStack": ["Python", "FastAPI", "Reinforcement Learning"],
+        "links": []
+      }
+    ]
+  },
+
+  "education": {
+    "title": "Education",
+    "prompt": "$ cat ./education.md",
+    "items": [
+      {
+        "id": "btech",
+        "degree": "B.Tech, Computer Science Engineering",
+        "institution": "Dhanekula Institute of Engineering & Technology",
+        "duration": { "start": "2023", "end": "Present", "display": "2023 – Present" },
+        "score": { "type": "CGPA", "value": "8.7", "scale": "10" },
+        "current": true
+      },
+      {
+        "id": "intermediate",
+        "degree": "Intermediate (MPC)",
+        "institution": "Sri Chaitanya Junior College",
+        "duration": { "start": "2021", "end": "2023", "display": "2021 – 2023" },
+        "score": { "type": "GPA", "value": "8.5", "scale": "10" },
+        "current": false
+      },
+      {
+        "id": "ssc",
+        "degree": "SSC",
+        "institution": "Aravinda High School",
+        "duration": { "start": "2020", "end": "2021", "display": "2020 – 2021" },
+        "score": { "type": "GPA", "value": "10.0", "scale": "10" },
+        "current": false
+      }
+    ]
+  },
+
+  "certifications": {
+    "title": "Certifications",
+    "prompt": "$ ls ./certificates",
+    "items": [
+      {
+        "id": "google-cloud-cybersecurity",
+        "name": "Google Cloud Cyber Security Professional",
+        "issuer": "Google Cloud",
+        "issuedOn": "Dec 2025",
+        "credentialId": null,
+        "links": [
+          { "type": "credential", "label": "View Credential", "url": null, "icon": "badge-check" }
+        ]
+      },
+      {
+        "id": "nxtwave-fullstack",
+        "name": "Industry-Ready Full Stack Development",
+        "issuer": "NxtWave CCBP Academy",
+        "issuedOn": "2025",
+        "credentialId": null,
+        "links": [
+          { "type": "credential", "label": "View Credential", "url": null, "icon": "badge-check" }
+        ]
+      }
+    ]
+  },
+
+  "contact": {
+    "title": "Get in Touch",
+    "prompt": "$ ./contact --new-message",
+    "intro": "Have a project in mind, an opportunity, or just want to say hello? My inbox is open.",
+    "successMessage": "Message sent. I'll get back to you soon.",
+    "errorMessage": "Something went wrong. Please try again or email me directly.",
+    "form": {
+      "endpoint": "/api/contact",
+      "fields": [
+        { "name": "name", "label": "Your name", "type": "text", "required": true, "maxLength": 80 },
+        { "name": "email", "label": "Your email", "type": "email", "required": true, "maxLength": 120 },
+        { "name": "message", "label": "Your message", "type": "textarea", "required": true, "maxLength": 2000 }
+      ],
+      "submitLabel": "Send Message"
+    }
+  },
+
+  "footer": {
+    "copyright": "Yaswanth Vardhan Killampalli",
+    "startYear": 2025,
+    "note": "Designed & built by Yaswanth"
+  }
+}

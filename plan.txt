@@ -1,0 +1,222 @@
+# Portfolio UI/UX Redesign – Premium Developer Portfolio
+
+Act as a senior UI/UX designer and frontend engineer. Your task is to transform my existing developer portfolio into a visually stunning, modern, premium-quality portfolio that feels professionally designed rather than like a generic developer template.
+
+## 1. Design Direction
+
+Create a portfolio with a distinctive visual identity:
+
+- Modern, minimal, sophisticated developer aesthetic.
+- Dark-first design with carefully balanced contrast.
+- Deep charcoal/near-black backgrounds, subtle gradients, and restrained indigo/cyan accents.
+- Clean typography with strong visual hierarchy.
+- Generous whitespace and intentional spacing.
+- Beautiful transitions, micro-interactions, and subtle motion.
+- A combination of editorial-style layouts, modern bento grids, and carefully structured content.
+- Consistent rounded corners, borders, shadows, and surface treatments.
+
+The design should feel like a combination of a premium personal website, a creative developer portfolio, and a modern SaaS product.
+
+Avoid making it look like a typical AI-generated portfolio with excessive gradients, glowing borders, oversized glass cards, and unnecessary decorative elements.
+
+## 2. Hero Section
+
+Make the hero the strongest visual part of the website.
+
+Requirements:
+- A visually engaging introduction with my name, professional identity, and headline.
+- Prominent typography with carefully controlled line breaks.
+- A short, meaningful introduction.
+- Animated role/title text with a smooth typing effect.
+- Profile image presented in an aesthetically pleasing layout.
+- Clear CTA buttons for viewing projects and contacting me.
+- GitHub and LinkedIn social links.
+- Availability/status indicator.
+- Subtle background details that add depth without distracting from the content.
+
+The hero should immediately communicate who I am, what I build, and what makes me different.
+
+## 3. About Section
+
+Design this as a visually engaging introduction rather than a plain text block.
+
+- Present my background and technical interests.
+- Highlight important achievements and statistics.
+- Use compact information cards where appropriate.
+- Make the section readable and personal.
+- Maintain a strong visual relationship with the Hero section.
+
+## 4. Skills Section
+
+Create an attractive and organized technical skills presentation.
+
+Group technologies into logical categories:
+- Programming Languages
+- Frontend Development
+- Backend Development
+- Databases
+- AI / Machine Learning
+- Cloud & DevOps
+- Tools & Technologies
+
+Requirements:
+- Use recognizable technology icons.
+- Display technology names clearly.
+- Avoid unnecessary progress bars or fake skill percentages.
+- Use interactive hover effects.
+- Maintain consistent icon sizing and alignment.
+- Make the section easy to scan.
+
+## 5. Projects Section
+
+Projects should be one of the most important sections.
+
+Create visually rich project cards with:
+
+- Project title and category.
+- Meaningful project description.
+- Technology stack.
+- Important achievements and measurable results.
+- Project screenshots or preview images where available.
+- GitHub, Live Demo, and Case Study links where available.
+- Attractive hover and interaction states.
+
+Showcase project details without overcrowding the cards.
+
+Use different card layouts where appropriate instead of repeating identical cards.
+
+Include a functional project archive link only if a real archive page exists.
+
+## 6. Experience, Education & Certifications
+
+Use polished timeline-based layouts.
+
+Experience:
+- Organization and role.
+- Duration.
+- Responsibilities and achievements.
+- Technologies used.
+
+Education:
+- Institution and degree.
+- Duration.
+- Relevant academic information.
+
+Certifications:
+- Certification name.
+- Issuing organization.
+- Issue date.
+- Credential verification link when available.
+
+Make these sections visually consistent but distinguishable.
+
+## 7. Contact Section
+
+Create a strong closing section that encourages visitors to connect.
+
+- Clear invitation to collaborate.
+- Email contact.
+- LinkedIn and GitHub links.
+- Functional contact form.
+- Proper loading, success, and error states.
+- Clean form validation and accessible input fields.
+
+Retain the existing Resend integration and API route.
+
+## 8. Navbar & Navigation
+
+Build a refined navigation experience.
+
+- Minimal and elegant navbar.
+- Smooth section navigation.
+- Active section indicator.
+- Responsive mobile navigation.
+- Theme toggle if both themes are supported.
+- Proper scroll behavior.
+- Accessible keyboard interactions.
+
+## 9. Animation & Interaction
+
+Use Framer Motion (`motion`) for purposeful animations.
+
+Implement:
+- Smooth section entrances.
+- Staggered content reveals.
+- Subtle card hover interactions.
+- Button feedback.
+- Smooth transitions between UI states.
+- Typing animations coordinated through the existing Redux Toolkit architecture.
+- Reduced-motion support using `prefers-reduced-motion`.
+
+Avoid:
+- Constantly running background animations.
+- Excessive parallax.
+- Unnecessary bouncing and scaling.
+- Animations that delay access to important content.
+
+Animations should enhance the experience, not become the experience.
+
+## 10. Responsive Design
+
+The website must be genuinely responsive.
+
+Optimize for:
+- Desktop monitors.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+Pay particular attention to typography, card layouts, navigation, spacing, image proportions, and touch targets.
+
+Do not simply shrink the desktop layout for mobile.
+
+## 11. Technical Constraints
+
+Work with the existing architecture and libraries:
+
+- React + Vite + TypeScript.
+- Tailwind CSS v4.
+- Redux Toolkit for shared state.
+- Framer Motion (`motion`).
+- shadcn/Base UI components where appropriate.
+- Lucide React icons.
+- React Icons for technology and brand logos.
+- `react-intersection-observer` for viewport detection.
+- Sonner for notifications.
+
+Architecture requirements:
+
+- Keep all portfolio content centralized in `data/data.json` or the existing `portfolioData` structure.
+- Avoid hardcoding portfolio content inside individual components.
+- Use reusable, properly typed components.
+- Maintain separation between UI, data, hooks, and Redux state.
+- Preserve existing contact form functionality.
+- Ensure every button and link performs a real action.
+- Avoid placeholder links such as `href="#"`.
+- Optimize images and use modern formats such as WebP.
+- Avoid unnecessary dependencies.
+
+## 12. Quality Standards
+
+Before considering the redesign complete:
+
+1. Inspect the entire existing codebase.
+2. Understand existing components and data structures.
+3. Maintain all existing portfolio information.
+4. Implement the new design consistently across every section.
+5. Verify all links and interactions.
+6. Test desktop, tablet, and mobile layouts.
+7. Check for TypeScript errors.
+8. Check browser console errors.
+9. Optimize animations and image loading.
+10. Ensure the final website feels cohesive and production-ready.
+
+## Final Design Goal
+
+I don't want a website that merely looks modern. I want a portfolio that feels intentionally art-directed, visually memorable, technically sophisticated, and professionally executed.
+
+Every section should have its own visual character while maintaining one consistent design language.
+
+Prioritize excellent typography, spacing, composition, hierarchy, and meaningful interactions over decorative effects.
+
+**Important:** Don't just describe design improvements or provide mockups. Implement the actual UI in the codebase, test it, and refine it until the result feels polished.
