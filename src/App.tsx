@@ -26,7 +26,7 @@ export function App() {
     <div className="min-h-svh bg-background text-foreground">
       <Navbar data={portfolioData} />
 
-      <main className="flex w-full flex-col px-15">
+      <main className="mx-auto flex w-full max-w-[68rem] flex-col px-4 sm:px-6 lg:px-8">
         <HeroSection data={portfolioData} />
         <Separator />
         <AboutSection data={portfolioData} />

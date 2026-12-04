@@ -53,7 +53,7 @@ export function HeroSection({ data }: HeroSectionProps) {
   return (
     <section
       id="hero"
-      className="relative scroll-mt-24 pt-10 pb-16 sm:pt-16 sm:pb-24"
+      className="relative scroll-mt-24 pt-8 pb-12 sm:pt-16 sm:pb-24"
     >
       {/* Subtle ambient background depth */}
       <div
@@ -85,7 +85,7 @@ export function HeroSection({ data }: HeroSectionProps) {
             <p className="font-mono text-xs tracking-wide text-primary sm:text-sm">
               {profile.name} · {hero.eyebrow}
             </p>
-            <h1 className="min-h-[2.2em] text-[clamp(2.6rem,6.5vw,5rem)] leading-[1.02] font-semibold tracking-[-0.06em] text-foreground">
+            <h1 className="min-h-[2.2em] text-[clamp(2rem,6.5vw,5rem)] leading-[1.05] font-semibold tracking-[-0.05em] text-foreground sm:leading-[1.02] sm:tracking-[-0.06em]">
               <TypedText
                 sectionId="hero"
                 lines={hero.typedLines}

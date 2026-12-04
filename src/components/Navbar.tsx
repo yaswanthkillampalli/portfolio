@@ -104,7 +104,7 @@ export function Navbar({ data }: NavbarProps) {
       initial={prefersReducedMotion ? false : { y: -16, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ type: "spring", stiffness: 320, damping: 28 }}
-      className="sticky top-0 z-40 w-full px-10 pt-4"
+      className="sticky top-0 z-40 w-full px-4 pt-3 sm:px-6 sm:pt-4 lg:px-8"
     >
       <div
         className={cn(
