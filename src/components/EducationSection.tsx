@@ -1,6 +1,7 @@
 import { GraduationCapIcon } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 
+import { AnimatedTimeline } from "@/components/AnimatedTimeline"
 import { SectionHeader } from "@/components/SectionHeader"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent } from "@/components/ui/card"
@@ -18,7 +19,7 @@ export function EducationSection({ data }: EducationSectionProps) {
     <section id="education" className="scroll-mt-24 py-14 sm:py-20">
       <SectionHeader prompt={education.prompt} title={education.title} />
 
-      <div className="relative flex flex-col gap-4 pl-6 before:absolute before:top-2 before:bottom-2 before:left-2 before:w-px before:bg-border">
+      <AnimatedTimeline className="gap-4">
         {education.items.map((edu, index) => (
           <motion.div
             key={edu.id}
@@ -66,7 +67,7 @@ export function EducationSection({ data }: EducationSectionProps) {
             </Card>
           </motion.div>
         ))}
-      </div>
+      </AnimatedTimeline>
     </section>
   )
 }

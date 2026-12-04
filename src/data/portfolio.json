@@ -73,9 +73,9 @@
   ],
 
   "typing": {
-    "speedMsPerChar": 28,
-    "startDelayMs": 250,
-    "pauseBetweenLinesMs": 350,
+    "speedMsPerChar": 24,
+    "startDelayMs": 180,
+    "pauseBetweenLinesMs": 260,
     "showCursor": true,
     "cursorChar": "▍",
     "allowSkip": true,
@@ -83,12 +83,13 @@
   },
 
   "hero": {
-    "eyebrow": "Software Engineer & AI Enthusiast",
+    "eyebrow": "Backend Developer & AI Engineer",
     "typedLines": [
-      "Crafting digital experiences",
-      "with precision."
+      "Engineering resilient backends",
+      "and intelligent APIs",
+      "built for scale."
     ],
-    "tagline": "Third-year Computer Science student and Full Stack Web Developer with hands-on experience in the MERN stack and AI/ML integrations.",
+    "tagline": "Final-year Computer Science student and Full Stack Web Developer with hands-on experience in the MERN stack and AI/ML integrations.",
     "ctas": [
       { "id": "works", "label": "View Works", "target": "#projects", "variant": "primary", "icon": "arrow-right" },
       { "id": "contact", "label": "Get in Touch", "target": "#contact", "variant": "ghost", "icon": "mail" }
@@ -99,7 +100,7 @@
     "title": "About Me",
     "prompt": "$ whoami",
     "paragraphs": [
-      "Third-year Computer Science student and Full Stack Web Developer with hands-on experience in the MERN stack and AI/ML integrations.",
+      "Final-year Computer Science student and Full Stack Web Developer with hands-on experience in the MERN stack and AI/ML integrations.",
       "Passionate about building scalable web applications and automating workflows to reduce human error.",
       "Proven ability to deliver end-to-end projects, from cloud-hosted collegiate platforms to AI-powered threat prediction models, with a strong focus on clean code and reliable system performance."
     ],
@@ -205,6 +206,49 @@
         ]
       },
       {
+        "id": "10xdevs",
+        "title": "10xdevs",
+        "subtitle": "Student Portfolio & Discovery Platform",
+        "duration": { "start": "Nov 2026", "end": "Nov 2026", "display": "Nov 2026" },
+        "featured": true,
+        "summary": "A full-stack student portfolio platform where students showcase projects, publications, achievements, experience, skills, and certifications with role-based access for faculty and admins.",
+        "highlights": [
+          "Built full CRUD portfolio sections (projects, publications, achievements, experience, skills, certifications) with public profile pages and discovery feeds.",
+          "Implemented role-based access control (student, faculty, admin), JWT authentication, password-reset OTPs via Resend, and rate limiting with Helmet.",
+          "Integrated direct browser image uploads via ImageKit with backend-signed requests and custom dashboard analytics."
+        ],
+        "metrics": [
+          { "value": "3 Roles", "label": "Student, Faculty, Admin" },
+          { "value": "6+", "label": "Portfolio modules" }
+        ],
+        "techStack": ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Resend", "ImageKit"],
+        "links": [
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/10xdevs", "icon": "github" }
+        ]
+      },
+      {
+        "id": "cyber-threat-ai-agent",
+        "title": "Cyber Threat AI Agent",
+        "subtitle": "Real-Time ML Cyber Threat Detection Platform",
+        "duration": { "start": "May 2026", "end": "May 2026", "display": "May 2026" },
+        "featured": false,
+        "summary": "A real-time cyber threat detection and auditing platform using XGBoost and Python ML models to classify network activity and visualize threat events.",
+        "highlights": [
+          "Built a modular 3-tier architecture connecting a React dashboard, Node.js API gateway, and Python Flask ML model server.",
+          "Trained and evaluated threat classification models on the CSE-CIC-IDS2018 dataset using XGBoost for real-time single and batch predictions.",
+          "Implemented persistent threat event logging in Supabase (PostgreSQL) with interactive Recharts visualizations."
+        ],
+        "metrics": [
+          { "value": "3-Tier", "label": "React + Node + Python ML" },
+          { "value": "IDS2018", "label": "Trained dataset" }
+        ],
+        "techStack": ["React", "Node.js", "Python", "XGBoost", "Supabase", "Recharts"],
+        "links": [
+          { "type": "live", "label": "Live Demo", "url": "https://model-frontend.yashdev.tech/", "icon": "globe" },
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/cyber-threat-ai-agent", "icon": "github" }
+        ]
+      },
+      {
         "id": "code-sprint",
         "title": "Code Sprint",
         "subtitle": "Online Coding Assessment & Automated Judging Platform",
@@ -227,6 +271,48 @@
         ]
       },
       {
+        "id": "project-bus-tracker",
+        "title": "Project Bus Tracker",
+        "subtitle": "Real-Time Bus & Driver Location Tracking System",
+        "duration": { "start": "Nov 2025", "end": "Nov 2025", "display": "Nov 2025" },
+        "featured": false,
+        "summary": "A multi-app transit tracking system combining a React Google Maps rider web app, an Expo React Native driver mobile app, and a Node.js + SQLite backend.",
+        "highlights": [
+          "Built a React and Google Maps API web tracker for live bus location monitoring and route visibility.",
+          "Developed an Expo React Native driver companion app with GPS location streaming via expo-location.",
+          "Implemented a Node.js, Express, and SQLite backend with JWT authentication and bcrypt password hashing."
+        ],
+        "metrics": [
+          { "value": "3 Apps", "label": "Web, Mobile Driver, API" },
+          { "value": "Live GPS", "label": "Real-time tracking" }
+        ],
+        "techStack": ["React", "React Native", "Expo", "Node.js", "Express.js", "SQLite", "Google Maps API"],
+        "links": [
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/project-bus-tracker", "icon": "github" }
+        ]
+      },
+      {
+        "id": "ai-presenter",
+        "title": "AI Presenter",
+        "subtitle": "Conversational AI Presentation Builder",
+        "duration": { "start": "Nov 2025", "end": "Nov 2025", "display": "Nov 2025" },
+        "featured": false,
+        "summary": "An AI-powered presentation assistant that converses with users to confirm a topic and generates structured slide decks with Gemini AI, Recharts, and React Flow.",
+        "highlights": [
+          "Built a conversational presentation assistant powered by Google Gemini 2.5 Flash that guides users from topic ideation to slide generation.",
+          "Integrated voice input via react-speech-recognition alongside interactive data visualizations using Recharts, Syncfusion Charts, and React Flow.",
+          "Implemented a Node.js and Express backend with Cloudinary media integration and large-payload JSON handling."
+        ],
+        "metrics": [
+          { "value": "Gemini 2.5", "label": "Slide generation" },
+          { "value": "Voice + UI", "label": "Speech & flowcharts" }
+        ],
+        "techStack": ["React", "Node.js", "Express.js", "Gemini AI", "React Flow", "Recharts", "Cloudinary"],
+        "links": [
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/ai-presenter", "icon": "github" }
+        ]
+      },
+      {
         "id": "mailops",
         "title": "MailOps",
         "subtitle": "AI-Powered Email Operations Dashboard",
@@ -246,6 +332,27 @@
         "links": [
           { "type": "live", "label": "Demo", "url": "https://drive.google.com/file/d/1z43lOct-FTzg6ARkW3jIr_NfJJrJbw2Z/view?usp=sharing", "icon": "globe" },
           { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/mail-ops", "icon": "github" }
+        ]
+      },
+      {
+        "id": "nxt-watch",
+        "title": "Nxt Watch",
+        "subtitle": "Video Streaming & Watchlist Web App",
+        "duration": { "start": "Aug 2025", "end": "Aug 2025", "display": "Aug 2025" },
+        "featured": false,
+        "summary": "A YouTube-inspired video streaming application built with React, featuring authentication, light/dark themes, trending and gaming feeds, and saved playlists.",
+        "highlights": [
+          "Implemented JWT cookie authentication, protected routes, and persistent Light/Dark theme switching with Styled Components.",
+          "Built Home, Trending, Gaming, Saved Videos, and Video Item Details views with search filtering and react-player playback.",
+          "Added unit and integration tests using React Testing Library, Jest, and Mock Service Worker (MSW)."
+        ],
+        "metrics": [
+          { "value": "5+ Routes", "label": "Protected video feeds" },
+          { "value": "Tested", "label": "RTL + MSW suite" }
+        ],
+        "techStack": ["React", "Styled Components", "React Router", "Jest", "MSW"],
+        "links": [
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/nxt-watch", "icon": "github" }
         ]
       }
     ],

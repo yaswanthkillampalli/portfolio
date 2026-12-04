@@ -2,7 +2,9 @@ import { ArrowRightIcon, ExternalLinkIcon, GlobeIcon } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 import { FaGithub } from "react-icons/fa6"
 
+import { CountUpMetric } from "@/components/CountUpMetric"
 import { SectionHeader } from "@/components/SectionHeader"
+import { SpotlightCard } from "@/components/SpotlightCard"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import {
@@ -44,7 +46,8 @@ export function ProjectsSection({ data }: ProjectsSectionProps) {
               whileHover={prefersReducedMotion ? undefined : { y: -3 }}
               className={isLead ? "lg:col-span-2" : undefined}
             >
-              <Card className="flex h-full flex-col justify-between border-border/80 bg-card/75 transition-colors hover:border-primary/40">
+              <SpotlightCard className="h-full">
+                <Card className="flex h-full flex-col justify-between border-border/80 bg-card/75 transition-colors hover:border-primary/40">
                 <CardHeader>
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div className="flex flex-col gap-1">
@@ -108,9 +111,10 @@ export function ProjectsSection({ data }: ProjectsSectionProps) {
                           key={metric.label}
                           className="flex flex-col justify-center gap-0.5 rounded-lg border border-border/70 bg-muted/40 px-3.5 py-2.5"
                         >
-                          <span className="font-mono text-lg font-semibold text-foreground sm:text-xl">
-                            {metric.value}
-                          </span>
+                          <CountUpMetric
+                            value={metric.value}
+                            className="font-mono text-lg font-semibold text-foreground sm:text-xl"
+                          />
                           <span className="text-xs text-muted-foreground">
                             {metric.label}
                           </span>
@@ -141,7 +145,8 @@ export function ProjectsSection({ data }: ProjectsSectionProps) {
                     </Button>
                   ))}
                 </CardFooter>
-              </Card>
+                </Card>
+              </SpotlightCard>
             </motion.div>
           )
         })}

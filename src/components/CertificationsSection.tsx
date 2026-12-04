@@ -2,6 +2,7 @@ import { BadgeCheckIcon, ExternalLinkIcon } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 
 import { SectionHeader } from "@/components/SectionHeader"
+import { SpotlightCard } from "@/components/SpotlightCard"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
@@ -35,7 +36,8 @@ export function CertificationsSection({ data }: CertificationsSectionProps) {
               ease: "easeOut",
             }}
           >
-            <Card className="h-full border-border/80 bg-card/70 transition-colors hover:border-primary/40">
+            <SpotlightCard className="h-full">
+              <Card className="h-full border-border/80 bg-card/70 transition-colors hover:border-primary/40">
               <CardContent className="flex h-full flex-col justify-between gap-4 pt-2">
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex flex-col gap-1">
@@ -76,7 +78,8 @@ export function CertificationsSection({ data }: CertificationsSectionProps) {
                     ))}
                 </div>
               </CardContent>
-            </Card>
+              </Card>
+            </SpotlightCard>
           </motion.div>
         ))}
       </div>

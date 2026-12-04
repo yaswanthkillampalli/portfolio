@@ -2,6 +2,7 @@ import * as React from "react"
 
 import Navbar from "@/components/Navbar"
 import { AboutSection } from "@/components/AboutSection"
+import { BottomSnow } from "@/components/BottomSnow"
 import { CertificationsSection } from "@/components/CertificationsSection"
 import { ContactSection } from "@/components/ContactSection"
 import { EducationSection } from "@/components/EducationSection"
@@ -45,6 +46,7 @@ export function App() {
       </main>
 
       <Footer data={portfolioData} />
+      <BottomSnow />
     </div>
   )
 }

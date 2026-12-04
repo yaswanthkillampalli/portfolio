@@ -147,7 +147,23 @@ export function ContactSection({ data }: ContactSectionProps) {
                     variant="secondary"
                     size="sm"
                     render={
-                      <a href={social.url} target="_blank" rel="noreferrer" />
+                      <a
+                        href={social.url}
+                        target={social.id !== "portfolio" ? "_blank" : undefined}
+                        rel={
+                          social.id !== "portfolio" ? "noreferrer" : undefined
+                        }
+                        onClick={
+                          social.id === "portfolio"
+                            ? (event) => {
+                                event.preventDefault()
+                                toast.info(
+                                  "You are already on the same website!"
+                                )
+                              }
+                            : undefined
+                        }
+                      />
                     }
                     nativeButton={false}
                   >

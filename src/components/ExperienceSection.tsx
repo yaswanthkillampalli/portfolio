@@ -1,6 +1,8 @@
 import { BriefcaseIcon, ExternalLinkIcon, MapPinIcon } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 
+import { AnimatedTimeline } from "@/components/AnimatedTimeline"
+import { CountUpMetric } from "@/components/CountUpMetric"
 import { SectionHeader } from "@/components/SectionHeader"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -18,7 +20,7 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
     <section id="experience" className="scroll-mt-24 py-14 sm:py-20">
       <SectionHeader prompt={experience.prompt} title={experience.title} />
 
-      <div className="relative flex flex-col gap-6 pl-6 before:absolute before:top-2 before:bottom-2 before:left-2 before:w-px before:bg-border">
+      <AnimatedTimeline className="gap-6">
         {experience.items.map((item, index) => (
           <motion.div
             key={item.id}
@@ -94,9 +96,10 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
                         key={metric.label}
                         className="flex items-baseline gap-2 rounded-lg border border-border/70 bg-muted/40 px-3 py-1.5"
                       >
-                        <span className="font-mono text-sm font-semibold text-foreground">
-                          {metric.value}
-                        </span>
+                        <CountUpMetric
+                          value={metric.value}
+                          className="font-mono text-sm font-semibold text-foreground"
+                        />
                         <span className="text-xs text-muted-foreground">
                           {metric.label}
                         </span>
@@ -116,7 +119,7 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
             </Card>
           </motion.div>
         ))}
-      </div>
+      </AnimatedTimeline>
     </section>
   )
 }

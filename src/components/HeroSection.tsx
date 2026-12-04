@@ -7,7 +7,11 @@ import {
 } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 import { FaGithub, FaLinkedin } from "react-icons/fa6"
+import { toast } from "sonner"
 
+import yashPhoto from "@/assets/yash_photo.jpg"
+import { MagneticButton } from "@/components/MagneticButton"
+import { SpotlightCard } from "@/components/SpotlightCard"
 import { TypedText } from "@/components/TypedText"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
@@ -85,11 +89,12 @@ export function HeroSection({ data }: HeroSectionProps) {
             <p className="font-mono text-xs tracking-wide text-primary sm:text-sm">
               {profile.name} · {hero.eyebrow}
             </p>
-            <h1 className="min-h-[2.2em] text-[clamp(2rem,6.5vw,5rem)] leading-[1.05] font-semibold tracking-[-0.05em] text-foreground sm:leading-[1.02] sm:tracking-[-0.06em]">
+            <h1 className="min-h-[4.4em] text-[clamp(1.85rem,5.2vw,4.25rem)] leading-[1.08] font-semibold tracking-[-0.04em] text-foreground sm:tracking-[-0.05em]">
               <TypedText
                 sectionId="hero"
                 lines={hero.typedLines}
                 config={typing}
+                lineClassName="block min-h-[1.08em]"
               />
             </h1>
             {typing.allowSkip && typingStatus === "typing" && (
@@ -109,19 +114,20 @@ export function HeroSection({ data }: HeroSectionProps) {
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
             {hero.ctas.map((cta) => (
-              <Button
-                key={cta.id}
-                size="lg"
-                variant={cta.variant === "primary" ? "default" : "outline"}
-                render={<a href={cta.target} />}
-                nativeButton={false}
-              >
-                {cta.icon === "mail" && <MailIcon data-icon="inline-start" />}
-                {cta.label}
-                {cta.icon === "arrow-right" && (
-                  <ArrowRightIcon data-icon="inline-end" />
-                )}
-              </Button>
+              <MagneticButton key={cta.id}>
+                <Button
+                  size="lg"
+                  variant={cta.variant === "primary" ? "default" : "outline"}
+                  render={<a href={cta.target} />}
+                  nativeButton={false}
+                >
+                  {cta.icon === "mail" && <MailIcon data-icon="inline-start" />}
+                  {cta.label}
+                  {cta.icon === "arrow-right" && (
+                    <ArrowRightIcon data-icon="inline-end" />
+                  )}
+                </Button>
+              </MagneticButton>
             ))}
           </div>
 
@@ -134,8 +140,24 @@ export function HeroSection({ data }: HeroSectionProps) {
                 render={
                   <a
                     href={social.url}
-                    target={social.url.startsWith("http") ? "_blank" : undefined}
-                    rel={social.url.startsWith("http") ? "noreferrer" : undefined}
+                    target={
+                      social.id !== "portfolio" && social.url.startsWith("http")
+                        ? "_blank"
+                        : undefined
+                    }
+                    rel={
+                      social.id !== "portfolio" && social.url.startsWith("http")
+                        ? "noreferrer"
+                        : undefined
+                    }
+                    onClick={
+                      social.id === "portfolio"
+                        ? (event) => {
+                            event.preventDefault()
+                            toast.info("You are already on the same website!")
+                          }
+                        : undefined
+                    }
                     aria-label={`${social.label} — ${social.sublabel}`}
                   />
                 }
@@ -154,46 +176,52 @@ export function HeroSection({ data }: HeroSectionProps) {
           transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
           className="lg:col-span-4"
         >
-          <Card className="border-border/80 bg-card/80 backdrop-blur-sm">
-            <CardContent className="flex flex-col gap-5 pt-2">
-              <div className="flex items-center gap-4">
-                <Avatar className="size-16 ring-1 ring-border">
-                  <AvatarImage src={profile.avatar} alt={profile.name} />
-                  <AvatarFallback className="font-mono text-base font-semibold">
-                    {initials}
-                  </AvatarFallback>
-                </Avatar>
-                <div className="flex flex-col gap-0.5">
-                  <span className="text-base font-semibold text-foreground">
-                    {profile.shortName}
-                  </span>
-                  <span className="text-xs text-muted-foreground">
-                    {profile.pronouns}
-                  </span>
-                  <span className="mt-1 inline-flex items-center gap-1 font-mono text-xs text-primary">
-                    <SparklesIcon className="size-3" />
-                    MERN &amp; AI/ML
-                  </span>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-2.5 border-t border-border/70 pt-4">
-                {data.about.quickFacts.map((fact) => (
-                  <div
-                    key={fact.label}
-                    className="flex flex-col gap-0.5 rounded-lg bg-muted/50 px-3 py-2"
-                  >
-                    <span className="font-mono text-[11px] text-muted-foreground">
-                      {fact.label}
+          <SpotlightCard>
+            <Card className="border-border/80 bg-card/80 backdrop-blur-sm">
+              <CardContent className="flex flex-col gap-5 pt-2">
+                <div className="flex items-center gap-4">
+                  <Avatar className="size-16 shrink-0 ring-1 ring-border">
+                    <AvatarImage
+                      src={yashPhoto}
+                      alt={profile.name}
+                      className="object-cover"
+                    />
+                    <AvatarFallback className="font-mono text-base font-semibold">
+                      {initials}
+                    </AvatarFallback>
+                  </Avatar>
+                  <div className="flex min-w-0 flex-col gap-0.5">
+                    <span className="text-base leading-snug font-semibold text-foreground">
+                      {profile.name}
                     </span>
-                    <span className="truncate text-xs font-medium text-foreground">
-                      {fact.value}
+                    <span className="text-xs text-muted-foreground">
+                      {profile.pronouns}
+                    </span>
+                    <span className="mt-1 inline-flex items-center gap-1 font-mono text-xs text-primary">
+                      <SparklesIcon className="size-3" />
+                      MERN &amp; AI/ML
                     </span>
                   </div>
-                ))}
-              </div>
-            </CardContent>
-          </Card>
+                </div>
+
+                <div className="grid grid-cols-2 gap-2.5 border-t border-border/70 pt-4">
+                  {data.about.quickFacts.map((fact) => (
+                    <div
+                      key={fact.label}
+                      className="flex flex-col gap-0.5 rounded-lg bg-muted/50 px-3 py-2"
+                    >
+                      <span className="font-mono text-[11px] text-muted-foreground">
+                        {fact.label}
+                      </span>
+                      <span className="truncate text-xs font-medium text-foreground">
+                        {fact.value}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+          </SpotlightCard>
         </motion.div>
       </div>
     </section>

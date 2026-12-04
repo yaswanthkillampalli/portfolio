@@ -7,6 +7,7 @@ import {
   useReducedMotion,
   useScroll,
 } from "motion/react"
+import { toast } from "sonner"
 
 import { ThemeToggle } from "@/components/ThemeToggle"
 import { Badge } from "@/components/ui/badge"
@@ -251,13 +252,25 @@ export function Navbar({ data }: NavbarProps) {
                           <a
                             href={social.url}
                             target={
+                              social.id !== "portfolio" &&
                               social.url.startsWith("http")
                                 ? "_blank"
                                 : undefined
                             }
                             rel={
+                              social.id !== "portfolio" &&
                               social.url.startsWith("http")
                                 ? "noreferrer"
+                                : undefined
+                            }
+                            onClick={
+                              social.id === "portfolio"
+                                ? (event) => {
+                                    event.preventDefault()
+                                    toast.info(
+                                      "You are already on the same website!"
+                                    )
+                                  }
                                 : undefined
                             }
                           />

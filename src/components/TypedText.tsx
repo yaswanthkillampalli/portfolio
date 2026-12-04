@@ -1,5 +1,5 @@
 import * as React from "react"
-import { useReducedMotion } from "motion/react"
+import { motion, useReducedMotion } from "motion/react"
 import { useInView } from "react-intersection-observer"
 
 import { useAppDispatch, useAppSelector } from "@/store/hooks"
@@ -118,17 +118,30 @@ export function TypedText({
         const isLastVisibleLine =
           index === renderedLines.length - 1 ||
           (renderedLines.length === 0 && index === 0)
+        const isLastLine = index === lines.length - 1
 
         return (
-          <span key={index} className={lineClassName ?? "block"}>
+          <span
+            key={index}
+            className={`${lineClassName ?? "block min-h-[1.08em]"} ${
+              isLastLine ? "text-primary" : ""
+            }`.trim()}
+          >
             {text}
             {config.showCursor && isTyping && isLastVisibleLine && (
-              <span
+              <motion.span
                 aria-hidden="true"
-                className="ml-0.5 inline-block animate-pulse text-indigo-400"
+                animate={{ opacity: [1, 1, 0, 0] }}
+                transition={{
+                  duration: 0.85,
+                  repeat: Infinity,
+                  times: [0, 0.49, 0.5, 1],
+                  ease: "linear",
+                }}
+                className="ml-0.5 inline-block text-primary"
               >
                 {config.cursorChar}
-              </span>
+              </motion.span>
             )}
           </span>
         )
