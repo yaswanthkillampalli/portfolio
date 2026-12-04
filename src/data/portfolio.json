@@ -183,25 +183,46 @@
     "prompt": "$ git log --projects",
     "items": [
       {
-        "id": "code-sprint",
-        "title": "Code Sprint Platform",
-        "subtitle": "Online competitive programming platform",
-        "duration": { "start": "Feb 2026", "end": "Mar 2026", "display": "Feb 2026 – Mar 2026" },
+        "id": "stayops-ai",
+        "title": "StayOps AI",
+        "subtitle": "Hospitality Operations Intelligence Platform",
+        "duration": { "start": "Nov 2026", "end": "Nov 2026", "display": "Nov 2026" },
         "featured": true,
-        "summary": "An online competitive programming platform with a sandboxed automated code judge that securely runs code across multiple language runtimes.",
+        "summary": "A full-stack hospitality operations platform that streamlines hotel and guest management workflows by connecting bookings, room allocation, parking, luggage handling, staff tasks, and Telegram-based guest communication.",
         "highlights": [
-          "Established an online competitive programming platform featuring a sandboxed automated code judge to securely execute code across multiple language runtimes.",
-          "Self-hosted and configured the Judge0 execution engine within a localized WSL environment, utilizing Cloudflare Tunnels to securely expose endpoints without open ports.",
-          "Formulated a real-time, socket-driven leaderboard tracking metrics for 100+ concurrent users, processing simultaneous submissions with evaluation latency under 200 ms.",
-          "Deployed a centralized contest coordinator dashboard enabling early finisher detection to dynamically designate event winners based on completion speed."
+          "Built an event-driven hospitality operations platform integrating guest bookings, automated room allocation, parking slot tracking, and luggage delivery workflows.",
+          "Integrated a Telegram Bot API command system (/parking-status, /request-vehicle, /luggage-status, /room-details) with QR-based check-in and Resend confirmation emails.",
+          "Implemented role-based access control with JWT authentication, n8n workflow automation, and local LLM integration (Ollama / Qwen) across modular Node.js and Express services."
         ],
         "metrics": [
-          { "value": "100+", "label": "Concurrent users" },
-          { "value": "<200 ms", "label": "Evaluation latency" }
+          { "value": "6+", "label": "Operational modules" },
+          { "value": "QR + Bot", "label": "Guest workflows" }
         ],
-        "techStack": ["Next.js", "MongoDB", "Judge0", "WSL", "Cloudflare Tunnels"],
+        "techStack": ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Telegram Bot API", "n8n", "Ollama"],
         "links": [
-          { "type": "live", "label": "Live Demo", "url": "https://codesprint.yashcodes.tech", "icon": "globe" },
+          { "type": "live", "label": "Live Demo", "url": "https://hops.yashcodes.tech/", "icon": "globe" },
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/stayhopsai", "icon": "github" }
+        ]
+      },
+      {
+        "id": "code-sprint",
+        "title": "Code Sprint",
+        "subtitle": "Online Coding Assessment & Automated Judging Platform",
+        "duration": { "start": "Feb 2026", "end": "Mar 2026", "display": "Feb 2026 – Mar 2026" },
+        "featured": false,
+        "summary": "A scalable online coding assessment platform with a parallel multi-language automated judging pipeline powered by Judge0 CE, complete with anti-cheat proctoring and an admin control panel.",
+        "highlights": [
+          "Implemented a parallel multi-language automated judging pipeline (C++, Python, Java) leveraging Judge0 CE with hidden driver templates and base64-encoded test dispatch.",
+          "Designed anti-cheat and proctoring features including a fullscreen-guarded environment, waiting room, live countdown timer, progress tracking dashboard, and admin control panel.",
+          "Conducted performance benchmarking of Judge0 CE, processing 1,000,000 Python summations in 0.033 seconds CPU time."
+        ],
+        "metrics": [
+          { "value": "0.033s", "label": "1M Python summations" },
+          { "value": "3 Langs", "label": "C++, Python, Java" }
+        ],
+        "techStack": ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Judge0 CE"],
+        "links": [
+          { "type": "live", "label": "Demo", "url": "https://drive.google.com/file/d/1mbb1JfjT_oQETPvUt6cNcQ3tmHKIIxP3/view?usp=sharing", "icon": "globe" },
           { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/code-sprint", "icon": "github" }
         ]
       },
@@ -210,21 +231,21 @@
         "title": "MailOps",
         "subtitle": "AI-Powered Email Operations Dashboard",
         "duration": { "start": "Oct 2025", "end": "Nov 2025", "display": "Oct 2025 – Nov 2025" },
-        "featured": true,
-        "summary": "An email triaging dashboard that classifies incoming messages through concurrent LLM orchestration and tracks tickets on a Kanban board.",
+        "featured": false,
+        "summary": "An AI-powered email operations dashboard that automates inbound support email ingestion and AI-driven triage while tracking real-time KPIs and pipeline metrics.",
         "highlights": [
-          "Constructed an active email triaging engine parsing incoming messages via webhooks, processing classification tasks in under 500 ms via concurrent LLM orchestration.",
-          "Styled a clean 10|30|60 interface to isolate core workspace layout modules, containing dynamic context elements that handle up to 1,200 emails daily without data drag.",
-          "Executed a fast Kanban module backed by asynchronous database polling on Supabase PostgreSQL, preventing data drift across multi-user ticket status changes."
+          "Automates inbound support email ingestion and AI-driven triage using DeBERTa, Groq, and MiniLM models.",
+          "Provides a React and TypeScript dashboard displaying real-time KPIs and support ticket statuses.",
+          "Implements AI pipeline monitoring to track token usage, latency, confidence, and staff match rates."
         ],
         "metrics": [
-          { "value": "<500 ms", "label": "Classification time" },
-          { "value": "1,200", "label": "Emails per day" }
+          { "value": "3 Models", "label": "DeBERTa, Groq, MiniLM" },
+          { "value": "Real-time", "label": "KPI & ticket tracking" }
         ],
-        "techStack": ["Next.js", "TypeScript", "Groq", "Cerebras", "Resend", "Supabase", "Vercel"],
+        "techStack": ["React", "TypeScript", "FastAPI", "Supabase", "Groq", "DeBERTa", "MiniLM"],
         "links": [
-          { "type": "live", "label": "Live Demo", "url": "https://mailops.yashcodes.tech", "icon": "globe" },
-          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/mailops", "icon": "github" }
+          { "type": "live", "label": "Demo", "url": "https://drive.google.com/file/d/1z43lOct-FTzg6ARkW3jIr_NfJJrJbw2Z/view?usp=sharing", "icon": "globe" },
+          { "type": "source", "label": "Source Code", "url": "https://github.com/yaswanthkillampalli/mail-ops", "icon": "github" }
         ]
       }
     ],
@@ -238,6 +259,26 @@
     "title": "Experience",
     "prompt": "$ cat ./experience.log",
     "items": [
+      {
+        "id": "evo11ve-genai-intern",
+        "company": "Evo11ve",
+        "companyUrl": "https://www.evo11ve.ai/",
+        "role": "Content & Data (Gen AI) Intern",
+        "type": "Internship",
+        "location": "Chennai, Tamil Nadu, India",
+        "duration": { "start": "Jun 2026", "end": "Sep 2026", "display": "June 2026 – September 2026" },
+        "highlights": [
+          "Automated a MongoDB data pipeline, boosting daily throughput by 350% (100 to 450 records) and eliminating manual processing.",
+          "Optimized Gemini AI prompts to slash token consumption, cutting monthly API costs while maintaining response quality.",
+          "Engineered a local caching layer for AI responses, eliminating duplicate network calls and lowering cloud expenses."
+        ],
+        "metrics": [
+          { "value": "350%", "label": "Daily throughput boost" },
+          { "value": "450/day", "label": "Automated records" }
+        ],
+        "techStack": ["MongoDB", "Gemini API", "Prompt Engineering", "Caching"],
+        "links": []
+      },
       {
         "id": "infosys-ml-intern",
         "company": "Infosys",
@@ -298,23 +339,33 @@
     "prompt": "$ ls ./certificates",
     "items": [
       {
-        "id": "google-cloud-cybersecurity",
-        "name": "Google Cloud Cyber Security Professional",
-        "issuer": "Google Cloud",
-        "issuedOn": "Dec 2025",
-        "credentialId": null,
+        "id": "claude-certified-architect-foundations",
+        "name": "Claude Certified Architect - Foundations",
+        "issuer": "Anthropic",
+        "issuedOn": "Nov 2026",
+        "credentialId": "5beb3335-936b-4d3a-97d6-00e8c037d566",
         "links": [
-          { "type": "credential", "label": "View Credential", "url": null, "icon": "badge-check" }
+          {
+            "type": "credential",
+            "label": "Verify Credential",
+            "url": "https://www.credly.com/badges/5beb3335-936b-4d3a-97d6-00e8c037d566/public_url",
+            "icon": "badge-check"
+          }
         ]
       },
       {
-        "id": "nxtwave-fullstack",
-        "name": "Industry-Ready Full Stack Development",
-        "issuer": "NxtWave CCBP Academy",
-        "issuedOn": "2025",
-        "credentialId": null,
+        "id": "claude-certified-developer-foundations",
+        "name": "Claude Certified Developer - Foundations",
+        "issuer": "Anthropic",
+        "issuedOn": "Nov 2026",
+        "credentialId": "7ab46090-c986-4370-b2c4-c44455a9423f",
         "links": [
-          { "type": "credential", "label": "View Credential", "url": null, "icon": "badge-check" }
+          {
+            "type": "credential",
+            "label": "Verify Credential",
+            "url": "https://www.credly.com/badges/7ab46090-c986-4370-b2c4-c44455a9423f/public_url",
+            "icon": "badge-check"
+          }
         ]
       }
     ]

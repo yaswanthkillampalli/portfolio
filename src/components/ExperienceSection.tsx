@@ -1,4 +1,4 @@
-import { BriefcaseIcon, MapPinIcon } from "lucide-react"
+import { BriefcaseIcon, ExternalLinkIcon, MapPinIcon } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 
 import { SectionHeader } from "@/components/SectionHeader"
@@ -47,7 +47,19 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
                     <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground sm:text-sm">
                       <span className="inline-flex items-center gap-1 font-medium text-foreground">
                         <BriefcaseIcon className="size-3.5 text-primary" />
-                        {item.company}
+                        {item.companyUrl ? (
+                          <a
+                            href={item.companyUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-1 transition-colors hover:text-primary"
+                          >
+                            {item.company}
+                            <ExternalLinkIcon className="size-3" />
+                          </a>
+                        ) : (
+                          item.company
+                        )}
                       </span>
                       <span>·</span>
                       <span className="inline-flex items-center gap-1">
