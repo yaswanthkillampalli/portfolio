@@ -70,7 +70,7 @@ export function ContactSection({ data }: ContactSectionProps) {
     event.preventDefault()
     if (!validate()) return
 
-    const accessKey = import.meta.env.EMAIL_ACCESS_KEY?.trim()
+    const accessKey = import.meta.env.VITE_FORM_ACCESS_KEY?.trim()
     if (!accessKey) {
       setErrorDetail("Form access key is not configured.")
       setStatus("error")
