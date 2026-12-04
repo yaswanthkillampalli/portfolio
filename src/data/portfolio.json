@@ -485,7 +485,7 @@
     "successMessage": "Message sent. I'll get back to you soon.",
     "errorMessage": "Something went wrong. Please try again or email me directly.",
     "form": {
-      "endpoint": "/api/contact",
+      "endpoint": "https://api.web3forms.com/submit",
       "fields": [
         { "name": "name", "label": "Your name", "type": "text", "required": true, "maxLength": 80 },
         { "name": "email", "label": "Your email", "type": "email", "required": true, "maxLength": 120 },

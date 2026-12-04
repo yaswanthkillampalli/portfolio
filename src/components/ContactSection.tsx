@@ -70,35 +70,52 @@ export function ContactSection({ data }: ContactSectionProps) {
     event.preventDefault()
     if (!validate()) return
 
+    const accessKey = import.meta.env.EMAIL_ACCESS_KEY?.trim()
+    if (!accessKey) {
+      setErrorDetail("Form access key is not configured.")
+      setStatus("error")
+      toast.error(contact.errorMessage)
+      return
+    }
+
     setStatus("submitting")
     setErrorDetail("")
+    const toastId = toast.loading("Sending message...")
 
     try {
-      const response = await fetch(contact.form.endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
-      })
-
-      if (!response.ok) {
-        throw new Error(`Request failed with status ${response.status}`)
+      const formData = new FormData()
+      formData.append("access_key", accessKey)
+      formData.append("subject", `Portfolio Contact from ${values.name.trim()}`)
+      for (const field of contact.form.fields) {
+        formData.append(field.name, (values[field.name] ?? "").trim())
       }
 
-      const contentType = response.headers.get("content-type") ?? ""
-      if (response.status !== 204 && !contentType.includes("application/json")) {
-        throw new Error("The contact endpoint returned an unexpected response.")
+      const response = await fetch(contact.form.endpoint, {
+        method: "POST",
+        body: formData,
+      })
+
+      const result = (await response.json()) as {
+        success?: boolean
+        message?: string
+      }
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.message ?? `Request failed with status ${response.status}`
+        )
       }
 
       setStatus("success")
       setValues({ name: "", email: "", message: "" })
-      toast.success(contact.successMessage)
+      toast.success(contact.successMessage, { id: toastId })
     } catch (error) {
       console.error("Contact form submission failed.", error)
       setErrorDetail(
         error instanceof Error ? error.message : "An unexpected error occurred."
       )
       setStatus("error")
-      toast.error(contact.errorMessage)
+      toast.error(contact.errorMessage, { id: toastId })
     }
   }
 
